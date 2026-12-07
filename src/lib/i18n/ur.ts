@@ -377,6 +377,8 @@ export const ur: Partial<Record<MessageKey, string>> = {
   "settingsPage.whatsappFormat": "ملک کا کوڈ شامل کریں۔ خالی جگہ اور + چل جائیں گے۔",
   "settingsPage.testWhatsapp": "ٹیسٹ بھیجیں",
   "settingsPage.whatsappLinkFirst": "نیچے بھیجنے والا نمبر جوڑیں۔ پھر یاد دہانیاں ایڈمن نمبر پر آئیں گی۔",
+  "wa.unsupportedTitle": "اس سرور پر QR سے لنک کرنا ممکن نہیں",
+  "wa.unsupportedHint": "لنک شدہ واٹس ایپ نمبر کے لیے ہر وقت چلنے والا سرور چاہیے، اور یہ ایپ Vercel پر چل رہی ہے۔ واٹس ایپ پر یاد دہانیوں کے لیے آفیشل WhatsApp Cloud API جوڑیں، یا بیک اینڈ کو ہر وقت چلنے والے سرور پر منتقل کریں۔",
   "wa.senderTitle": "بھیجنے والا نمبر",
   "wa.senderHint": "وہ واٹس ایپ نمبر جوڑیں جو یاد دہانیاں بھیجے گا، بالکل واٹس ایپ ویب کی طرح۔ فارم کا الگ نمبر استعمال کریں، ایڈمن کا اپنا نہیں۔",
   "wa.showQr": "QR کوڈ دکھائیں",

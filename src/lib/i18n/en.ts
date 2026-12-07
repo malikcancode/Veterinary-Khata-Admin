@@ -411,6 +411,8 @@ export const en = {
   "settingsPage.whatsappFormat": "Include the country code. Spaces and + are fine.",
   "settingsPage.testWhatsapp": "Send test",
   "settingsPage.whatsappLinkFirst": "Link a sender number below. Reminders then arrive on the admin number.",
+  "wa.unsupportedTitle": "QR linking is not available on this server",
+  "wa.unsupportedHint": "A linked WhatsApp number needs a server that stays on all the time, and this app runs on Vercel. To get reminders on WhatsApp, connect the official WhatsApp Cloud API, or move the backend to an always-on server.",
   "wa.senderTitle": "Sender number",
   "wa.senderHint": "Link the WhatsApp number that sends the reminders, the same way as WhatsApp Web. Use a spare farm number, not the admin's own.",
   "wa.showQr": "Show QR code",

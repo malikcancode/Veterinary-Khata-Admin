@@ -56,6 +56,18 @@ export function WhatsAppLinkPanel({
     "text-[0.7rem] font-semibold tracking-wide text-ink/55 uppercase";
   const steps = "text-xs leading-relaxed text-ink/70";
 
+  if (link?.supported === false) {
+    return (
+      <div className={`${box} space-y-1.5 bg-surface/60`}>
+        <p className={label}>{t("wa.senderTitle")}</p>
+        <p className="text-sm font-semibold text-ink">
+          {t("wa.unsupportedTitle")}
+        </p>
+        <p className={steps}>{t("wa.unsupportedHint")}</p>
+      </div>
+    );
+  }
+
   if (status === "CONNECTED") {
     return (
       <div className={`${box} flex items-center justify-between gap-3`}>

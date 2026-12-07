@@ -397,6 +397,8 @@ export type WhatsAppLinkStatus =
 
 export type WhatsAppLink = {
   provider: "linked" | "cloud";
+  /** False where the server cannot keep a linked number (e.g. Vercel). */
+  supported?: boolean;
   status: WhatsAppLinkStatus;
   qr: string | null;
   pairingCode: string | null;
