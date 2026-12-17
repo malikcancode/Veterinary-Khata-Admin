@@ -396,3 +396,13 @@ export function PrintIcon({ className }: IconProps) {
     </svg>
   );
 }
+
+export function WalletIcon({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" className={className}>
+      <path d="M4 7.5A2.5 2.5 0 0 1 6.5 5H17v2.5" {...stroke} />
+      <rect x="4" y="7.5" width="16" height="11.5" rx="2.5" {...stroke} />
+      <path d="M20 11.5h-3.5a1.75 1.75 0 0 0 0 3.5H20" {...stroke} />
+    </svg>
+  );
+}

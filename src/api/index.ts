@@ -17,3 +17,4 @@ export { reportsApi } from "./reports";
 export type * from "./reports";
 export { uploadsApi } from "./uploads";
 export { scheduleApi } from "./schedule";
+export { financeApi, type FinanceRange, type ExpenseFilters } from "./finance";

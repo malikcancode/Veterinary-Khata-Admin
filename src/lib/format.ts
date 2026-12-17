@@ -107,3 +107,21 @@ export function animalLabel(
   if (!a) return "";
   return a.name ? `${a.name} · Tag ${a.tag}` : `Tag ${a.tag}`;
 }
+
+/** Rupees with thousands separators, e.g. "Rs 12,500". Whole rupees unless there are paisa. */
+export function formatMoney(n: number | null | undefined): string {
+  if (n === null || n === undefined || Number.isNaN(n)) return "—";
+  const sign = n < 0 ? "-" : "";
+  const value = Math.abs(n).toLocaleString("en-PK", {
+    maximumFractionDigits: Number.isInteger(n) ? 0 : 2,
+  });
+  return `${sign}Rs ${value}`;
+}
+
+/** Short rupee figure for chart axes: 950, 12.5k, 1.2M. */
+export function formatMoneyShort(n: number): string {
+  const abs = Math.abs(n);
+  if (abs >= 1_000_000) return `${+(n / 1_000_000).toFixed(1)}M`;
+  if (abs >= 1_000) return `${+(n / 1_000).toFixed(1)}k`;
+  return String(Math.round(n));
+}

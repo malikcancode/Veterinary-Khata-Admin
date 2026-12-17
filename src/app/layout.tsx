@@ -40,7 +40,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${publicSans.variable} h-full antialiased`}
       suppressHydrationWarning
     >
-      <body className="min-h-full">
+      {/* Browser extensions (e.g. ColorZilla) add attributes to <body>. */}
+      <body className="min-h-full" suppressHydrationWarning>
         <I18nProvider>
           <ToastProvider>{children}</ToastProvider>
         </I18nProvider>

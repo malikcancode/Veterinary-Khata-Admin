@@ -406,3 +406,41 @@ export type WhatsAppLink = {
   name: string | null;
   error: string | null;
 };
+
+/* ---- income & expenses ---- */
+export type Expense = {
+  id: string;
+  date: ISODate;
+  /** A preset key (fodder, feed, …) or the owner's own text. */
+  category: string;
+  amount: number;
+  notes?: string;
+};
+
+export type ExpenseInput = {
+  date: string;
+  category: string;
+  amount: number;
+  notes?: string;
+};
+
+export type FinancePoint = {
+  /** Day (YYYY-MM-DD), or the 1st of the month when grouped by month. */
+  date: string;
+  litres: number;
+  income: number;
+  expenses: number;
+  profit: number;
+};
+
+export type FinanceSummary = {
+  from: string;
+  to: string;
+  group: "day" | "month";
+  /** Price per litre today; null until one is set. */
+  price: number | null;
+  prices: Array<{ from: string; price: number }>;
+  totals: { litres: number; income: number; expenses: number; profit: number };
+  series: FinancePoint[];
+  byCategory: Array<{ category: string; total: number; count: number }>;
+};

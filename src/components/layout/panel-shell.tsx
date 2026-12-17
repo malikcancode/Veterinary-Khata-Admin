@@ -40,6 +40,7 @@ import {
   ReportIcon,
   ExportIcon,
   SettingsIcon,
+  WalletIcon,
 } from "@/components/icons";
 
 const icons = {
@@ -48,6 +49,7 @@ const icons = {
   "/health": HealthIcon,
   "/breeding": BreedingIcon,
   "/milk": MilkIcon,
+  "/finance": WalletIcon,
   "/reminders": RemindersIcon,
   "/quick-add": QuickAddIcon,
   "/reports": ReportIcon,

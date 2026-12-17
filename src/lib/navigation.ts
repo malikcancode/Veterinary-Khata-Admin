@@ -7,6 +7,7 @@ type NavItem = {
     | "/health"
     | "/breeding"
     | "/milk"
+    | "/finance"
     | "/reminders"
     | "/quick-add"
     | "/reports"
@@ -21,6 +22,7 @@ export const panelNav: NavItem[] = [
   { href: "/animals", labelKey: "nav.animals" },
   { href: "/quick-add", labelKey: "nav.quickAdd" },
   { href: "/milk", labelKey: "nav.milk" },
+  { href: "/finance", labelKey: "nav.finance" },
   { href: "/reminders", labelKey: "nav.reminders" },
   { href: "/health", labelKey: "nav.health" },
   { href: "/breeding", labelKey: "nav.breeding" },

@@ -6,6 +6,7 @@ export type HelpTopic =
   | "animalDetail"
   | "quickAdd"
   | "milk"
+  | "finance"
   | "reminders"
   | "health"
   | "breeding"
@@ -67,6 +68,15 @@ export const HELP: Record<"en" | "ur", Record<HelpTopic, HelpEntry>> = {
         "Daily totals, the trend and per-animal totals are calculated automatically.",
         "When a day's total falls well below the animal's recent average, a drop alert is raised. Set the threshold in Alerts.",
         "Only species with Milk turned on in Cycle durations appear here.",
+      ],
+    },
+    finance: {
+      intro: "What the farm earns from milk and what it spends.",
+      points: [
+        "Set the milk price per litre once. Income is worked out on its own from the litres saved in Milk, so you never type income in.",
+        "A new price applies from today. Earlier days keep the price they had, so past months don't change.",
+        "Add each expense with its type (fodder, feed, medicine…) or write your own type, an amount and a date. Expenses can be added offline.",
+        "The chart shows two bars for each day (or month), like a cricket score chart: teal for income, orange for expenses. Where the teal bar is taller the farm made a profit. Tap a bar to read that day or month.",
       ],
     },
     reminders: {
@@ -167,6 +177,15 @@ export const HELP: Record<"en" | "ur", Record<HelpTopic, HelpEntry>> = {
         "روزانہ کل، رجحان اور ہر جانور کا کل خود حساب ہوتا ہے۔",
         "جب دن کا دودھ جانور کی حالیہ اوسط سے کافی کم ہو تو الرٹ آتا ہے۔ حد الرٹس میں طے کریں۔",
         "صرف وہ انواع یہاں آتی ہیں جن کے لیے دورانیوں میں دودھ آن ہے۔",
+      ],
+    },
+    finance: {
+      intro: "فارم کی دودھ سے کمائی اور اس کے اخراجات۔",
+      points: [
+        "دودھ کی فی لیٹر قیمت ایک بار درج کریں۔ آمدن دودھ میں محفوظ لیٹروں سے خود حساب ہوتی ہے، آمدن لکھنی نہیں پڑتی۔",
+        "نئی قیمت آج سے لاگو ہوتی ہے۔ پچھلے دنوں کی قیمت وہی رہتی ہے، اس لیے پچھلے مہینے نہیں بدلتے۔",
+        "ہر خرچہ اس کی قسم (چارہ، ونڈا، دوائی…) یا اپنی لکھی قسم، رقم اور تاریخ کے ساتھ درج کریں۔ خرچہ آف لائن بھی درج ہو سکتا ہے۔",
+        "گراف میں ہر دن (یا مہینے) کے دو کالم ہیں، کرکٹ اسکور چارٹ کی طرح: سبز آمدن، نارنجی اخراجات۔ جہاں سبز کالم اونچا ہو وہاں منافع ہے۔ کسی دن یا مہینے کو دیکھنے کے لیے کالم پر ٹیپ کریں۔",
       ],
     },
     reminders: {
